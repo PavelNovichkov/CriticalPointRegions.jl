@@ -1,0 +1,8 @@
+# Pull requests that extend [compat] when a new version of a dependency appears; CI
+# then tests the package with that version.
+version: 2
+updates:
+  - package-ecosystem: "julia"
+    directory: "/"
+    schedule:
+      interval: "monthly"

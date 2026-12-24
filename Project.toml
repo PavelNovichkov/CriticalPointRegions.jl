@@ -1,0 +1,24 @@
+name = "CriticalPointRegions"
+uuid = "adf0a623-c084-4de2-aaef-b0bfe750cf6b"
+authors = ["Pavel P. Novichkov"]
+version = "0.1.0"
+
+[deps]
+HomotopyContinuation = "f213a82b-91d6-5c5d-acf7-10f1c761b327"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+Nemo = "2edaba10-b0f1-5616-af89-8c11ac63239a"
+PrecompileTools = "aea7be01-6a6a-4083-8856-8a6e6704d82a"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+SparseArrays = "2f01184e-e22b-5df5-ae63-d93ebab69eaf"
+
+[compat]
+HomotopyContinuation = "2.22"
+LinearAlgebra = "1"
+Nemo = "0.56, 0.57, 0.58"
+PrecompileTools = "1"
+Random = "1"
+SparseArrays = "1"
+julia = "1.13.5"
+
+[workspace]
+projects = ["test"]

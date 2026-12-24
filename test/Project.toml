@@ -1,0 +1,12 @@
+[deps]
+Aqua = "4c88cf16-eb10-579e-8560-4a9242c79595"
+CriticalPointRegions = "adf0a623-c084-4de2-aaef-b0bfe750cf6b"
+ExplicitImports = "7d51a73a-1435-4ff3-83d9-f097790105c7"
+Nemo = "2edaba10-b0f1-5616-af89-8c11ac63239a"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+# The bound of Nemo is that of the package.
+[compat]
+Aqua = "0.8"
+ExplicitImports = "1"
+Test = "1"

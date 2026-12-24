@@ -1,0 +1,8 @@
+module ExplicitImportsTest
+
+using CriticalPointRegions: CriticalPointRegions
+using ExplicitImports: test_explicit_imports
+
+test_explicit_imports(CriticalPointRegions)
+
+end
