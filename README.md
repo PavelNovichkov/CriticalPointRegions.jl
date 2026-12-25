@@ -5,7 +5,7 @@ expansion by regions, including hidden ones such as the potential, Glauber and L
 regions.  It accompanies the paper
 
 > Pavel P. Novichkov, *Critical Points and Asymptotic Expansions of Feynman Integrals*,
-> arXiv number to be added.
+> [arXiv:2612.41201](https://arxiv.org/abs/2612.41201).
 
 For generic propagator powers ν and dimension d, the number of master integrals equals the
 number of critical points of the integrand x^ν G(x; λ)^(−d/2) in the Lee–Pomeransky (LP)
